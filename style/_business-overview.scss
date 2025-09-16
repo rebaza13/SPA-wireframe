@@ -1,0 +1,57 @@
+@use 'variables' as *;
+.business {
+    background-color: $container-color;
+    padding-top: $space-lg;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+        &__title {
+     font-size: $font-size-xl;   
+     max-width: 70%;
+     text-align: center;
+    }
+    &__description {
+        font-size:  $font-size-base;
+        color: $color-text;
+        text-align: center;
+        max-width: 70%;
+        margin: 2rem 0;
+    }
+
+    &__features {
+        margin: 2rem 0;
+        display: flex;
+        flex-direction: row;
+       justify-content: center;
+       align-items: center;
+        gap: $space-md;
+        background-color: rgba(213, 213, 213, 0.759);
+    }
+
+    &__feature{
+    
+        padding: 0.6rem 2rem;
+        text-align: center;
+        position: relative;
+      
+        &:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            right: -0.5rem;
+            height: 80%;
+            width: 0.08rem;
+            background-color: $image-color;
+        }
+    }
+
+    &__image{
+        background-color: $image-color;
+        width: 50%;
+        height: 20rem;
+        margin-bottom: 1rem;
+    }
+}

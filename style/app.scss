@@ -1,0 +1,15 @@
+@use 'reset' as *;
+@use 'variables' as *;
+@use 'header' as *;
+@use 'hero' as *;
+@use 'trust' as *;
+@use 'business-overview' as *;
+@use 'partners' as *;
+@use 'blogs' as *;
+@use 'feedbacks' as *;
+@use 'faq' as *;
+
+body {
+    min-height: 100%;
+    background-color: white;
+}

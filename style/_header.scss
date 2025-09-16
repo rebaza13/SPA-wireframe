@@ -1,0 +1,39 @@
+
+
+.header {
+    display: flex;
+    align-items: center;
+    height: 6rem;
+  
+    &__logo {
+        width: 50px;
+        height: 50px;
+        background-color: black;
+        border-radius: 50%;
+        margin-left: 1.25rem;
+    }
+
+    &__nav{
+        margin-left: auto;
+        margin-right: 1.25rem;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    &__item {
+          padding: 0.875rem 1.25rem;
+          
+          &--active {
+            background-color: rgba($color: #000000, $alpha: 0.3);
+          }
+    }
+    &__button {
+        background-color: black;
+        color: white;
+        padding: 0.875rem 1.25rem;
+    }
+}

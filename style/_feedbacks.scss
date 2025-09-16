@@ -1,0 +1,72 @@
+@use 'variables' as *;
+
+.feedbacks {
+    background-color: white;
+    width: 100%;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ 
+
+    &__title {
+        text-align: center;
+        font-size: 3rem;
+        font-weight: 600;
+        margin: 0 0 4rem 0;
+    }
+    &__container {
+        display: flex;
+        gap: 1.25rem;
+        align-items: center;
+    }
+   
+    &__comment-card {
+     background-color: $container-color;
+     padding: 1rem;
+     border-radius: 0.125rem;     
+     width: 31.25rem;  
+     height: 14.5rem;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+    }
+
+    &__profile{
+        display: flex;
+        gap: 0.875rem;
+        align-items: center;
+    }
+
+    &__profile-image {
+        width: 3.125rem;
+        height: 3.125rem;
+        background-color: black;
+        border-radius: 50%;
+    }
+    &__profile-text-wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+    &__profile-title {
+        font-size: rgb(55, 54, 54);
+    }
+    &__profile-sub {
+        font-size: $font-size-sm;
+        color:  $image-color;
+    }
+
+    &__previous,&__next {
+        background-color: $image-color;
+        width: 3.125rem; 
+        height: 3.125rem;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+}

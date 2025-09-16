@@ -1,0 +1,47 @@
+@use 'variables' as *;
+
+.faq {
+ background-color: $container-color;
+ display: flex;
+ justify-content: center;
+  gap: 5rem;
+  padding: 4rem 0;
+}
+
+.faq__image {
+       min-width: 29.125rem;
+    height: 29.125rem;
+    background-color: $image-color;
+    margin-left: 10rem;
+   
+  // Styles for the image element
+}
+
+.faq__questions {
+ margin-right: 10rem;
+  // Styles for the questions container
+}
+
+.faq__item {
+    margin-top: 2rem;
+    background-color: white;
+    padding: 1rem;
+  // Styles for each individual question/answer item
+}
+
+.faq__question {
+    font-weight: 700;
+    font-size: $font-size-lg;
+  // Styles for the question text
+}
+
+.faq__answer {
+    margin-top: 1rem;
+    color: $image-color;
+    font-size: $font-size-sm;
+  // Styles for the answer text
+}
+
+.faq__toggle {
+  // Styles for the expand/collapse button
+}

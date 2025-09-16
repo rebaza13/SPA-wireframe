@@ -1,0 +1,79 @@
+@use 'variables' as *;
+
+.trust {
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+ margin: 2rem 4rem;
+    &__title {
+     font-size: $font-size-xxl;   
+    }
+    &__description {
+        font-size:  $font-size-base;
+        color: $color-text;
+        max-width: 70%;
+    }
+
+    &__container {
+        margin-top: 5rem;
+        display: flex;
+        width: 100%;
+        height: 100%;
+        gap: 0.5rem;
+    }
+
+    &__images {
+        padding: 1rem;
+        flex: 1;
+        display: grid;
+        grid-template-columns: repeat(8,1fr);
+        grid-template-rows: repeat(8,1fr);
+        // background-color: aquamarine;
+        grid-gap: $space-md;
+    }
+
+    &__image:nth-child(1){
+        background-color: $container-color;
+        grid-area: 1 /1 / 5 / 6;
+        margin-bottom: 0.25rem;
+    }
+
+    &__image:nth-child(2){
+        margin-top: $space-md;
+         background-color: $container-color;
+        grid-area: 1 / 6 / 5 / 9;
+        
+
+    }
+    &__image:nth-child(3){
+        background-color: $container-color;
+        grid-area: 5 / 3 / 9 /7 ;
+
+    }
+
+    &__list {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+       margin-left: 6rem;
+        gap: $space-xl;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: row;
+        align-items: start;
+        justify-items: start;
+        gap: $space-sm;
+        max-width: 28rem;
+    }
+
+    &__button {
+        background-color: black;
+        padding: 0.875rem 1.25rem;
+        color: white;
+    }
+}
